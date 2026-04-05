@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>WattWise</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header>
+      <h1>WattWise</h1>
+      <div id="voice-toggle">
+        <button id="reportPdfBtn" class="header-btn">
+          <span class="btn-text">Generate PDF</span>
+        </button>
+        <button id="themeBtn" class="header-btn">
+          <span class="btn-text">Toggle Theme</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="devices">
+      </section>
+
+      <div class="right-panel">
+        <div id="newDevice" class="new-device-panel">
+          <div class="new-device-form">
+            <input type="text" id="newDeviceId" placeholder="Device ID (e.g., lamp1)">
+            <select id="deviceType">
+              <option value="bulb">Bulb</option>
+              <option value="fan">Fan</option>
+              <option value="AC">AC</option>
+            </select>
+            <button id="addDeviceBtn">Add Device</button>
+          </div>
+        </div>
+
+        <aside id="alerts">
+          <div class="alerts-header">
+            <button id="clearMessages" class="small-btn">Clear Messages</button>
+          </div>
+          <div id="messages"></div>
+        </aside>
+      </div>
+    </main>
+
+    <footer>
+      <small>WattWise — simulated IoT home energy monitor</small>
+    </footer>
+
+    <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+    <script src="/dashboard.js"></script>
+  </body>
+</html>

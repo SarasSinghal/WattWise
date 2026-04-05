@@ -1,0 +1,27 @@
+{
+  "generatedAt": "2026-01-09T03:05:32.512Z",
+  "period": "2026-01",
+  "profile": "user-1",
+  "totalKwh": 0.067149,
+  "totalCost": 0.0121,
+  "rate": 0.18,
+  "devices": {
+    "AC": {
+      "kwh": 0.066982,
+      "cost": 0.0121,
+      "lastPower": 1200,
+      "status": "ON"
+    },
+    "fan": {
+      "kwh": 0.000167,
+      "cost": 0,
+      "lastPower": 0,
+      "status": "OFF"
+    }
+  },
+  "recommendations": [
+    "Reduce runtime or upgrade to an energy-efficient model for AC (used 0.067 kWh, est. $0.01).",
+    "Consider load shifting or scheduled operation for: AC to lower peak demand charges.",
+    "Replace incandescent bulbs with LED alternatives to save energy."
+  ]
+}

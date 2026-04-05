@@ -1,0 +1,11 @@
+{
+  "electricityRate": 0.18,
+  "globalMaxWatts": 5000,
+  "lockdownDeviceCount": 2,
+  "devices": {
+    "bulb": { "safeMax": 15, "critical": 50, "spikeMultiplier": 3 },
+    "fan": { "safeMax": 60, "critical": 200, "spikeMultiplier": 3 },
+    "AC": { "safeMax": 1500, "critical": 3000, "spikeMultiplier": 2 },
+    "fridge": { "safeMax": 200, "critical": 800, "spikeMultiplier": 4 }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "wattwise",
+  "version": "1.0.0",
+  "description": "WattWise - simulated IoT energy monitor with safety engine, MQTT and web dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:dev": "node server.js",
+    "device:fan": "node devices/fan.js",
+    "device:ac": "node devices/AC.js",
+    "device:bulb": "node devices/bulb.js"
+  },
+  "author": "WattWise",
+  "license": "MIT",
+  "dependencies": {
+    "aedes": "^0.49.0",
+    "websocket-stream": "^5.0.2",
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "mqtt": "^4.3.7",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2",
+    "pdfkit": "^0.13.0",
+    "uuid": "^9.0.0"
+  }
+}

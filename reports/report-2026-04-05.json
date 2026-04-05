@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-04-04T18:49:12.288Z",
+  "period": "2026-04",
+  "profile": null,
+  "totalKwh": 0.000358,
+  "totalCost": 0.0001,
+  "rate": 0.18,
+  "devices": {
+    "testbulb2": {
+      "kwh": 0.000121,
+      "cost": 0,
+      "lastPower": 0,
+      "status": "OFF"
+    },
+    "dede": {
+      "kwh": 0.00015,
+      "cost": 0,
+      "lastPower": 0,
+      "status": "OFF"
+    },
+    "jyuy": {
+      "kwh": 0.000088,
+      "cost": 0,
+      "lastPower": 9,
+      "status": "ON"
+    }
+  },
+  "recommendations": [
+    "Reduce runtime or upgrade to an energy-efficient model for dede (used 0.000 kWh, est. $0.00).",
+    "Consider load shifting or scheduled operation for: dede, testbulb2 to lower peak demand charges.",
+    "Replace incandescent bulbs with LED alternatives to save energy."
+  ]
+}
